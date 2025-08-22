@@ -1,0 +1,129 @@
+
+:root {
+  --card-bg: #ffffff;
+  --card-border: rgba(0, 0, 0, 0.06);
+  --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  --card-hover-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+  --brand: #108a24;
+  --brand-weak: #e7f6ea;
+  --text-strong: #1b1b1b;
+  --text-soft: #555;
+}
+
+
+.cards-section {
+  padding: 20px;
+  background: transparent;
+}
+
+.cards-heading {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  color: var(--text-strong);
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+
+.card {
+  position: relative;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  min-height: 132px; 
+  overflow: hidden;
+  animation: cardFloat 6s ease-in-out infinite;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--card-hover-shadow);
+}
+
+
+@keyframes cardFloat {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.card-row {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  align-items: center;
+  gap: 12px;
+}
+
+.card-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--brand-weak);
+  font-size: 22px;
+}
+
+.card-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-strong);
+}
+
+.card-value {
+  margin: 2px 0 0 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-strong);
+  letter-spacing: 0.2px;
+}
+
+.card-note {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+@media (max-width: 768px) {
+  .cards-section {
+    padding: 14px;
+  }
+  .card {
+    padding: 14px;
+    min-height: 120px;
+  }
+  .card-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+  .card-title {
+    font-size: 0.9rem;
+  }
+  .card-value {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .cards-grid {
+    grid-template-columns: 1fr; 
+  }
+}

@@ -1,0 +1,54 @@
+.account-wrap {
+  background: #000b02;
+  min-height: 100vh;
+}
+
+.account-inner {
+  max-width: 800px;
+  margin: auto;
+}
+
+.pane {
+  background: #000000;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.details {
+  margin: 0;
+  color: white;
+}
+
+.details .row-line {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.details dt {
+  font-weight: bold;
+  color: #198754; 
+}
+
+.details dd {
+  margin: 0;
+}
+
+.details .emph {
+   
+  font-weight: 600;
+}
+
+.bank-ico {
+  color: #198754; 
+}
+
+.account-tabs .nav-link.active {
+  background-color: #198754 !important;
+  color: #fff !important;
+  border-radius: 8px;
+}
+
+
+

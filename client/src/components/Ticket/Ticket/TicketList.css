@@ -1,0 +1,110 @@
+:root {
+  --bg: #0b0c0e;
+  --table: #111214;
+  --text: #eaeaea;
+  --border: #2a2b31;
+  --red: #e55353;
+  --green: #2ecc71;
+  --gold: #ffcc00;
+  --gold-ink: #1a1305;
+  --chip: #222328;
+}
+
+/* container */
+.list-container {
+  background: var(--bg);
+  padding: 24px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* header */
+.top-bar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+.btn-add {
+  background: var(--gold);
+  color: var(--gold-ink);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 22px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-add:hover { background: #ffd633; }
+
+/* table */
+.data-table {
+  background: var(--table);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.table-head,
+.table-row {
+  display: grid;
+  gap: 1px;
+  grid-template-columns: 1.4fr 1fr 1.6fr 1.2fr 0.8fr;
+  padding: 14px 20px;
+  align-items: center;
+}
+.table-head {
+  font-weight: bold;
+  color: #fff;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+  text-transform: uppercase;
+  background: #16171a;
+}
+.table-row {
+  font-size: 14px;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+.table-row:hover {
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+}
+
+/* issue pill */
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--chip);
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--text);
+}
+.tag-icon { font-size: 14px; }
+.tag-arrow { margin-left: auto; font-size: 16px; }
+
+/* cells */
+.ref-code { color: var(--gold); font-weight: 600; }
+.text-ellipsis { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* status */
+.status-tag {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 13px;
+  text-align: center;
+  display: inline-block;
+  min-width: 70px;
+}
+.status-tag.closed { background: var(--red); color: #fff; }
+.status-tag.open { background: var(--green); color: #000; }
+
+/* empty */
+.no-records {
+  padding: 16px 20px;
+  color: #888;
+  font-style: italic;
+}

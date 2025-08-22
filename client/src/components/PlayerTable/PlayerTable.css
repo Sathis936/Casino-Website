@@ -1,0 +1,55 @@
+/* ==== Player Table Container ==== */
+.player-table-container {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  overflow-x: auto; /* Allow scroll if table is too wide */
+}
+
+/* ==== Base Table Styles ==== */
+.player-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.player-table th {
+  text-align: left;
+  padding: 12px;
+  background: #f8f8f8;
+  font-weight: 600;
+}
+
+.player-table td {
+  padding: 12px;
+  border-top: 1px solid #eee;
+}
+
+/* ==== Tablet (Medium Screens) ==== */
+@media (max-width: 1024px) {
+  .player-table-container {
+    padding: 15px;
+  }
+
+  .player-table th,
+  .player-table td {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .player-table-container {
+    padding: 10px;
+  }
+
+  .player-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .player-table th,
+  .player-table td {
+    padding: 8px;
+    font-size: 14px;
+  }
+}

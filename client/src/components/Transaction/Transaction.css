@@ -1,0 +1,250 @@
+.transaction-page {
+  padding: 30px 50px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: #ffffff;
+   width: 100%; 
+   margin: 0 auto;  
+}
+.amount {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+}
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.withdrawable-balance {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+.withdrawable-balance span {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 20px;
+
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-direction: column;   
+  gap: 10px;
+}
+
+.filter-btn {
+  width: 150px;
+  padding: 10px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #000000;   
+}
+
+.filter-btn.active {
+  border-color: #007bff;
+  background: #f0f8ff;
+  color: #000000;   
+}
+.expand-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #444;
+  transition: transform 0.2s ease;
+}
+.filter-options {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-box {
+  width: 160px;
+  padding: 10px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+  color: #000;   
+}
+
+.filter-box input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #000000;   
+}
+
+.history-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 15px 0;
+  color: #333;
+}
+
+.transaction-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 16px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.transaction-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.transaction-card .card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.type-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+  text-transform: uppercase;
+}
+.amount {
+  font-size: 18px;
+  font-weight: 600;
+  color: #d32f2f;
+}
+.status {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.status.success {
+  color: #28a745;
+  background: #e9f9ee;
+}
+.status.pending {
+  color: #f59e0b;
+  background: #fff7e6;
+}
+.status.failed {
+  background: #fdeaea;
+  color: #e63946;
+}
+
+
+.info-section {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  gap: 20px;
+  align-items: start;
+  margin: 15px 0;
+}
+.balance-info, .bank-info {
+  font-size: 14px;
+  color: #000;   
+}
+.balance-info h4, .bank-info h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #000;   
+}
+.vertical-divider {
+  width: 1px;
+  background: #ddd;
+}
+.info-section {
+  margin-top: 12px;
+  padding-top: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #eee;
+  animation: slideDown 0.3s ease;
+}
+.date-time {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #777;
+}
+
+.transaction-summary {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 25px;
+  padding: 18px 20px;
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  background: #fafafa;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.transaction-summary div {
+  text-align: center;
+  flex: 1;
+  color: #000;  
+}
+.transaction-summary strong {
+  font-size: 18px;
+  font-weight: 600;
+}
+.transaction-summary p {
+  font-size: 13px;
+  margin-top: 5px;
+  color: #000;   
+}
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.transaction-summary .highlight strong {
+  color: #28a745;
+}
+.balance-info h4,
+.bank-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #222;
+}/* Vertical Divider */
+.vertical-divider {
+  width: 1px;
+  background: #ddd;
+  margin: 0 10px;
+}

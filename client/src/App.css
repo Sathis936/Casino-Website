@@ -1,0 +1,32 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  width: 100vw;
+  overflow-x: hidden;
+  flex-direction: column;
+  background: #f4f6f8;
+}
+
+.page-wrap {
+  flex: 1;
+  padding: 20px;
+  background-color:black !important ;
+  color: white  ;
+}
+
+
+.au-backdrop { z-index: 1040; }
+.au-modal    { z-index: 1050; }
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.page-wrap {
+  flex: 1 1 auto;
+}
+
+.dashboard-home > * + * {
+  margin-top: 24px;
+}

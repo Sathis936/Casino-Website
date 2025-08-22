@@ -1,0 +1,67 @@
+.player-row td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.player-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.player-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.positive {
+  color: green;
+}
+
+.negative {
+  color: red;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+@media (max-width: 1024px) {
+  .player-row td {
+    padding: 10px;
+  }
+
+  .player-avatar {
+    width: 35px;
+    height: 35px;
+  }
+
+  .actions button {
+    margin-right: 4px;
+  }
+}
+
+@media (max-width: 600px) {
+  .player-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .player-avatar {
+    width: 30px;
+    height: 30px;
+  }
+
+  .player-row td {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .actions button {
+    margin-right: 3px;
+  }
+}
